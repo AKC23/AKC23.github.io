@@ -1,8 +1,8 @@
 # Ahmadul Karim Chowdhury
 
-**Data Analyst | Data Engineer | Visualization Expert**
+**Business Analyst | Data Engineer | Visualization Expert**
 
-Top Rated freelance data analyst based in Dhaka, Bangladesh. I build dashboards, data pipelines and predictive models that turn messy data into numbers leaders can act on.
+Top Rated freelance business analyst based in Dhaka, Bangladesh. I turn business questions into decisions through market and customer analysis, KPI dashboards, data pipelines and forecasting models leaders can act on.
 
 **Live site:** https://akc23.github.io
 
@@ -21,4 +21,6 @@ C. **Upwork:** https://www.upwork.com/freelancers/~014330e592a3028571
 D. **GitHub:** https://github.com/AKC23  
 E. **Kaggle:** https://www.kaggle.com/ahmadulkc  
 F. **ResearchGate:** https://www.researchgate.net/profile/Ahmadul-Chowdhury  
-G. **YouTube:** https://www.youtube.com/channel/UCsrAIm1TuOTUx92EJ3WGZ6A
+G. **YouTube:** https://www.youtube.com/channel/UCsrAIm1TuOTUx92EJ3WGZ6A  
+H. **Strava:** https://www.strava.com/athletes/457335932  
+I. **Facebook:** https://www.facebook.com/ahmadul.chow/
